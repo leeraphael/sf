@@ -8,8 +8,7 @@
 <script>
   // 固定入口：網址換了由 mini 上的 tunnel_keeper.py 自動改這行
   var BASE = "https://abu-owner-psp-eligibility.trycloudflare.com";
-  var p = location.pathname.replace(/^\/sf\/?/, "/");
-  location.replace(BASE + (p === "/" ? "/spearfish-public" : p) + location.search + location.hash);
+  location.replace(BASE + "/spearfish-public" + location.search + location.hash);   // 帶著 ?src= 標籤過去
 </script>
 <style>body{font-family:-apple-system,"PingFang TC",sans-serif;background:#f7f3ea;color:#3a3328;display:flex;min-height:90vh;align-items:center;justify-content:center;text-align:center}a{color:#2f6f7e}</style>
 </head>
